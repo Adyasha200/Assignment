@@ -1,0 +1,241 @@
+/* App.css */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  --primary-color: #6c23ff;
+  --secondary-color: #f0f0f5;
+  --text-color: #333;
+  --subtle-text-color: #777;
+  --border-color: #ccc;
+  --placeholder-color: #a0a0a0;
+  --light-purple: #9c73ff;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--secondary-color);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.mobile-container {
+  width: 100%;
+  max-width: 400px;
+  min-height: 80vh;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  /* Default: content starts from the top */
+  justify-content: flex-start;
+}
+
+/* This is the key override for the welcome screen only */
+.welcome-screen {
+  justify-content: flex-end; /* This pushes the content to the bottom */
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.content h1 {
+  font-size: 2.2em;
+  font-weight: 700;
+  color: var(--text-color);
+  margin-bottom: 10px;
+}
+
+.content p {
+  color: var(--subtle-text-color);
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex-grow: 1; /* This pushes the buttons down */
+}
+
+.button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.create-account-btn {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.create-account-btn:hover {
+  background-color: #5a1dc7;
+}
+
+.login-btn {
+  background-color: var(--light-purple);
+  color: white;
+}
+
+.login-btn:hover {
+  background-color: #7e47e5;
+}
+
+/* --- Form and Profile Styling --- */
+header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-top: 20px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 1.5em;
+  cursor: pointer;
+  color: var(--text-color);
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+header h2 {
+  font-size: 1.8em;
+  font-weight: 700;
+  margin: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  position: relative;
+}
+
+.form-group label {
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  background-color: white;
+  padding: 0 5px;
+  font-size: 0.8em;
+  color: var(--subtle-text-color);
+}
+
+.form-group input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 1em;
+  color: var(--text-color);
+}
+
+.form-group input::placeholder {
+  color: var(--placeholder-color);
+}
+
+.agency-question {
+  font-size: 0.9em;
+  color: var(--subtle-text-color);
+  margin: 0;
+}
+
+.radio-group label {
+  margin-right: 20px;
+  color: var(--subtle-text-color);
+}
+
+.radio-group input {
+  margin-right: 5px;
+}
+
+.create-account-submit,
+.login-submit-btn {
+  background-color: var(--primary-color);
+  color: white;
+  margin-top: 20px;
+}
+
+.profile-card {
+  background-color: #f7f7f7;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.profile-details {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.profile-image-container {
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.camera-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: #eee;
+  padding: 5px;
+  border-radius: 50%;
+  font-size: 0.8em;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile-info h3 {
+  margin: 0;
+  font-weight: 500;
+}
+
+.profile-info p {
+  margin: 0;
+  color: var(--subtle-text-color);
+  font-size: 0.9em;
+}
+
+.profile-description {
+  font-size: 0.9em;
+  color: var(--subtle-text-color);
+  line-height: 1.6;
+  border-bottom: 1px dashed var(--border-color);
+  padding-bottom: 20px;
+}
